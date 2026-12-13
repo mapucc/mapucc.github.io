@@ -1,21 +1,22 @@
-# Georgia Field Guide 2026
+# Georgia Explorer 2026
 
-Mobile-friendly field guide for Mario and Lionella, 23–30 December 2026.
+A flexible, mobile-friendly exploration space for Mario and Lionella, 23–30 December 2026.
 
 ## Open online
 
 [https://mapucc.github.io/](https://mapucc.github.io/)
 
-## Features
+## Explore freely
 
-- Eight-day itinerary with automatic device-date selection
-- Live Open-Meteo forecasts with saved offline fallback
-- Live OSRM road-network drive estimates, clearly marked as not closure-aware
-- Official road and lift status links
-- Offline photos, route map, ski guidance, restaurants, budget and contacts
-- Persistent booking checks, itinerary checks, driver details, notes, insurance fields and currency settings
-- JSON backup export/import
+- Mood-based discovery instead of a fixed daily timetable
+- Interactive place cards, local stories, weather-aware suggestions and map links
+- Saved favourite places and optional location-based distance sorting
+- Live Open-Meteo weather for Tbilisi, Kazbegi and Gudauri
+- Seven-day snowfall charts and modelled snow depth, clearly distinguished from piste reports
+- Live OSRM road-network drive estimates and official road/lift links
+- Restaurant, provider, currency, emergency and notes tools
+- No activity checkboxes
 
-The guide is a single self-contained `index.html`. Download it for fully offline content and images. Maps, calls, provider links and live data require a connection. Personal notes and settings remain in the browser on the user’s device; they are not stored in this repository.
+The guide is a single self-contained `index.html` with embedded photos. Live data and external links require a connection. Saved favourites, notes and settings remain in the browser on the user’s device and can be exported/imported as JSON. A downloadable copy provides offline content and images.
 
-Photo credits and source links are included in the guide.
+Photo credits and source links are included in the app.
